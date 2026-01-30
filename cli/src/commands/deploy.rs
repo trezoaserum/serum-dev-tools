@@ -29,7 +29,7 @@ pub fn deploy(
         let program_keypair_path = Path::new("./dev-tools/serum-dex-dev.json");
         let program_artifact_path = Path::new("./dev-tools/serum-dex.so");
 
-        let exit = Command::new("solana")
+        let exit = Command::new("trezoa")
             .arg("program")
             .arg("deploy")
             .arg("--url")

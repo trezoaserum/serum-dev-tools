@@ -1,4 +1,4 @@
-import { Signer, Transaction } from "@solana/web3.js";
+import { Signer, Transaction } from "@trezoa/web3.js";
 
 export type TransactionWithSigners = {
   transaction: Transaction;

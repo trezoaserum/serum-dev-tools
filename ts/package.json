@@ -1,18 +1,18 @@
 {
-  "name": "@project-serum/serum-dev-tools",
+  "name": "@trezoa-serum/serum-dev-tools",
   "version": "1.0.5",
   "description": "developer tooling suite for building on serum",
   "repository": {
     "type": "git",
-    "url": "https://github.com/project-serum/serum-dev-tools.git"
+    "url": "https://github.com/trezoa-serum/serum-dev-tools.git"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "author": "Sayantan Karmakar",
   "keywords": [
-    "solana",
-    "project-serum",
+    "trezoa",
+    "trezoa-serum",
     "developer",
     "tools",
     "serum-dex"
@@ -58,9 +58,9 @@
     "typescript": "^4.6.3"
   },
   "dependencies": {
-    "@project-serum/serum": "^0.13.62",
-    "@solana/spl-token": "^0.2.0",
-    "@solana/web3.js": "^1.37.0",
+    "@trezoa-serum/serum": "^0.13.62",
+    "@trezoa/tpl-token": "^0.2.0",
+    "@trezoa/web3.js": "^1.37.0",
     "axios": "^0.27.2",
     "bn.js": "^5.2.0"
   }

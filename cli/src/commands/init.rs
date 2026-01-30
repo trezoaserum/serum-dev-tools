@@ -15,7 +15,7 @@ struct ArtifactResponse {
     binary: String,
 }
 
-const REGISTRY_URL: &str = "https://anchor.projectserum.com/api/v0";
+const REGISTRY_URL: &str = "https://trezoaanchor.trezoaserum.com/api/v0";
 const SERUM_DEX_ID: &str = "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin";
 
 pub fn init() -> Result<()> {

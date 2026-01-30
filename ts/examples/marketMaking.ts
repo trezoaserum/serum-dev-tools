@@ -1,4 +1,4 @@
-import { Connection, LAMPORTS_PER_SOL, PublicKey } from "@solana/web3.js";
+import { Connection, LAMPORTS_PER_SOL, PublicKey } from "@trezoa/web3.js";
 import { Dex, FileKeypair } from "../src";
 
 process.on("beforeExit", () => console.log("Parent process exiting..."));
@@ -54,7 +54,7 @@ const main = async () => {
     durationInSecs: 30,
     orderCount: 3,
     initialBidSize: 1000,
-    baseGeckoSymbol: "solana",
+    baseGeckoSymbol: "trezoa",
     quoteGeckoSymbol: "usd",
     verbose: true,
   });

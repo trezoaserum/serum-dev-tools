@@ -1,13 +1,13 @@
-import { DexInstructions, Market } from "@project-serum/serum";
+import { DexInstructions, Market } from "@trezoa-serum/serum";
 import {
   OpenOrders,
   Order,
   OrderParams,
-} from "@project-serum/serum/lib/market";
+} from "@trezoa-serum/serum/lib/market";
 import {
   createInitializeAccountInstruction,
   TOKEN_PROGRAM_ID,
-} from "@solana/spl-token";
+} from "@trezoa/tpl-token";
 import {
   Connection,
   Keypair,
@@ -15,8 +15,8 @@ import {
   SystemProgram,
   Transaction,
   TransactionInstruction,
-} from "@solana/web3.js";
-import { Market as SerumMarket } from "@project-serum/serum";
+} from "@trezoa/web3.js";
+import { Market as SerumMarket } from "@trezoa-serum/serum";
 import { Coin } from "./coin";
 import { getDecimalCount, withAssociatedTokenAccount } from "./utils";
 import { OrderType, SelfTradeBehaviour, TransactionWithSigners } from "./types";
@@ -84,7 +84,7 @@ export class DexMarket {
   /**
    * Load a `DexMarket` instance from a given market address.
    *
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param programID The address of the `serum-dex` program deployed.
    * @param marketAddress The address of the market to load.
    * @param baseCoin The base `Coin` object provided by the `Coin` class.
@@ -124,7 +124,7 @@ export class DexMarket {
    * @param quoteVault The Token Account that would be used as the quote vault.
    * @param baseCoin The base `Coin` object provided by the `Coin` class.
    * @param quoteCoin The quote `Coin` object provided by the `Coin` class.
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @returns
    */
   static async createMarketVaultsTransaction(
@@ -175,7 +175,7 @@ export class DexMarket {
    *
    * @param accounts The `MarketAccounts` object containing the accounts needed for initializing the market.
    * @param payer The `Keypair` object of the account that will pay for the transaction.
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param programID The address of the `serum-dex` program deployed.
    * @returns
    */
@@ -272,7 +272,7 @@ export class DexMarket {
   /**
    * Create a `Transaction` object for placing an order.
    *
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param owner The `Keypair` of the owner of the order.
    * @param serumMarket The `Market` object from `serum-ts` package.
    * @param side The `Side` of the order.
@@ -325,7 +325,7 @@ export class DexMarket {
 
     const payer = side === "sell" ? baseCurrencyAccount : quoteCurrencyAccount;
     if (!payer) {
-      throw new Error("Need an SPL token account for cost currency as payer");
+      throw new Error("Need an TPL token account for cost currency as payer");
     }
 
     const params: OrderParams<PublicKey> = {
@@ -361,7 +361,7 @@ export class DexMarket {
   /**
    * Place an order on the DexMarket.
    *
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param owner The `Keypair` of the owner of the order.
    * @param serumMarket The `Market` object from `serum-ts` package.
    * @param side The `Side` of the order.
@@ -401,7 +401,7 @@ export class DexMarket {
   /**
    * Create a `Transaction` object for cancelling an order.
    *
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param owner The `Keypair` of the owner of the order.
    * @param serumMarket The `Market` object from `serum-ts` package.
    * @param order The `Order` object to cancel.
@@ -428,7 +428,7 @@ export class DexMarket {
   /**
    * Cancel an order on the DexMarket.
    *
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param owner The `PublicKey` of the owner of the order.
    * @param serumMarket The `Market` object from `serum-ts` package.
    * @param order The `Order` object to cancel.
@@ -458,7 +458,7 @@ export class DexMarket {
    *
    * @param owner The `Keypair` for which orders have to be fetched.
    * @param serumMarket The `Market` object from `serum-ts` package.
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @returns
    */
   static async getOrdersForOwner(
@@ -479,7 +479,7 @@ export class DexMarket {
    *
    * @param owner The `Keypair` for which OpenOrders account is required.
    * @param serumMarket The `Market` object from `serum-ts` package.
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @returns
    */
   static async getOrCreateOpenOrderAccount(

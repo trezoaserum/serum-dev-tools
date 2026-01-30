@@ -1,4 +1,4 @@
-import { createMint } from "@solana/spl-token";
+import { createMint } from "@trezoa/tpl-token";
 import BN from "bn.js";
 import {
   Connection,
@@ -6,9 +6,9 @@ import {
   PublicKey,
   sendAndConfirmTransaction,
   Transaction,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { DexMarket, MarketAccounts } from "./market";
-import { DexInstructions } from "@project-serum/serum";
+import { DexInstructions } from "@trezoa-serum/serum";
 import { getVaultOwnerAndNonce } from "./utils";
 import { Coin } from "./coin";
 import { ChildProcess, fork } from "child_process";

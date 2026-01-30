@@ -8,7 +8,7 @@ pub fn instance() -> Result<()> {
         return Err(DevToolError::NotInitialized.into());
     }
 
-    let address = Command::new("solana")
+    let address = Command::new("trezoa")
         .arg("address")
         .arg("-k")
         .arg("./dev-tools/serum-dex-dev.json")
@@ -18,7 +18,7 @@ pub fn instance() -> Result<()> {
         .expect("Must get address");
 
     if !address.status.success() {
-        println!("There was a problem running solana address: {:?}.", address);
+        println!("There was a problem running trezoa address: {:?}.", address);
         std::process::exit(address.status.code().unwrap_or(1));
     }
 

@@ -2,8 +2,8 @@ import {
   createAssociatedTokenAccountInstruction,
   getAccount,
   getAssociatedTokenAddress,
-} from "@solana/spl-token";
-import { Connection, Keypair, PublicKey, Transaction } from "@solana/web3.js";
+} from "@trezoa/tpl-token";
+import { Connection, Keypair, PublicKey, Transaction } from "@trezoa/web3.js";
 import BN from "bn.js";
 
 export async function getVaultOwnerAndNonce(

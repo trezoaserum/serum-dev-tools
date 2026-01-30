@@ -776,7 +776,7 @@ footer .tsd-legend {
     font-weight: normal;
 }
 
-.tsd-anchor {
+.tsd-trezoaanchor {
     position: absolute;
     top: -100px;
 }
@@ -784,7 +784,7 @@ footer .tsd-legend {
 .tsd-member {
     position: relative;
 }
-.tsd-member .tsd-anchor + h3 {
+.tsd-member .tsd-trezoaanchor + h3 {
     margin-top: 0;
     margin-bottom: 0;
     border-bottom: none;
@@ -1142,7 +1142,7 @@ footer .tsd-legend {
 .tsd-panel > .tsd-signatures .tsd-signature.tsd-kind-icon:before {
     left: 20px;
 }
-.tsd-panel > a.anchor + .tsd-signatures {
+.tsd-panel > a.trezoaanchor + .tsd-signatures {
     border-top-width: 0;
     margin-top: -20px;
 }
@@ -1397,18 +1397,18 @@ img {
     max-width: 100%;
 }
 
-.tsd-anchor-icon {
+.tsd-trezoaanchor-icon {
     margin-left: 10px;
     vertical-align: middle;
     color: var(--color-text);
 }
 
-.tsd-anchor-icon svg {
+.tsd-trezoaanchor-icon svg {
     width: 1em;
     height: 1em;
     visibility: hidden;
 }
 
-.tsd-anchor-link:hover > .tsd-anchor-icon svg {
+.tsd-trezoaanchor-link:hover > .tsd-trezoaanchor-icon svg {
     visibility: visible;
 }

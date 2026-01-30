@@ -2,14 +2,14 @@ import {
   getMint,
   getOrCreateAssociatedTokenAccount,
   mintTo,
-} from "@solana/spl-token";
+} from "@trezoa/tpl-token";
 import {
   Connection,
   Keypair,
   PublicKey,
   RpcResponseAndContext,
   TokenAmount,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 
 export class Coin {
   private _symbol: string;
@@ -59,7 +59,7 @@ export class Coin {
   /**
    * Load an exisiting mint as a Coin.
    *
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @param symbol The symbol to assign to the coin.
    * @param mint The `PublicKey` of the Mint for the coin.
    * @param mintAuthority The minting authority `Keypair` for the coin.
@@ -142,7 +142,7 @@ export class Coin {
    * Get the token balance for the specified owner.
    *
    * @param owner The `Keypair` whose balance to fetch.
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    * @returns
    */
   public async getBalance(
@@ -171,7 +171,7 @@ export class Coin {
    *
    * @param decimalAmount The amount of tokens to fund account with, in decimal notation.
    * @param owner The `Keypair` to fund.
-   * @param connection The `Connection` object to connect to Solana.
+   * @param connection The `Connection` object to connect to Trezoa.
    */
   public async fundAccount(
     decimalAmount: number,

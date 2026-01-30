@@ -6,7 +6,7 @@ A developer tooling suite for building on Serum.
 
 1. Get a local validator running
 ```
-solana-test-validator -r
+trezoa-test-validator -r
 ```
 
 2. Init `serum-dev-tools` CLI in the `/cli` directory

@@ -1,6 +1,6 @@
 # Serum DevTools 🛠️
 
-A developer tooling CLI for building on [serum-dex](https://github.com/project-serum/serum-dex/).
+A developer tooling CLI for building on [serum-dex](https://github.com/trezoa-serum/serum-dex/).
 
 ```
 cargo install serum-dev-tools
@@ -32,4 +32,4 @@ serum-dev-tools localnet
 
 ---
 
-For a more detailed guide, check out this [article](https://www.wordcelclub.com/sayantan.sol/getting-started-with-serum-dex)
+For a more detailed guide, check out this [article](https://www.wordcelclub.com/sayantan.trz/getting-started-with-serum-dex)

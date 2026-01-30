@@ -1,10 +1,10 @@
 # Serum DevTools 🛠️
 
-A developer tooling SDK for building on [serum-dex](https://github.com/project-serum/serum-dex/).
+A developer tooling SDK for building on [serum-dex](https://github.com/trezoa-serum/serum-dex/).
 
 ## Prerequisites
 
-You will need to use the `FileKeypair` class that extends the [`Keypair`](https://solana-labs.github.io/solana-web3.js/classes/Keypair.html) class from [`@solana/web3.js`](https://npmjs.com/package/@solana/web3.js) to provide easy file-based keypair management, which is required for the market making features provided by this package.
+You will need to use the `FileKeypair` class that extends the [`Keypair`](https://trezoa-team.github.io/trezoa-web3.js/classes/Keypair.html) class from [`@trezoa/web3.js`](https://npmjs.com/package/@trezoa/web3.js) to provide easy file-based keypair management, which is required for the market making features provided by this package.
 
 ```javascript
 const owner = FileKeypair.generate("./scripts/keys/owner.json");
@@ -16,18 +16,18 @@ const airdropSig = await connection.requestAirdrop(
 await connection.confirmTransaction(airdropSig);
 ```
 
-You need to have a [serum-dex](https://github.com/project-serum/serum-dex/) program deployed on the cluster you wish to interact with.
+You need to have a [serum-dex](https://github.com/trezoa-serum/serum-dex/) program deployed on the cluster you wish to interact with.
 
 You can either,
 
-- Use the [serum-dev-tools CLI](https://github.com/project-serum/serum-dev-tools/tree/main/cli) to deploy the program.
+- Use the [serum-dev-tools CLI](https://github.com/trezoa-serum/serum-dev-tools/tree/main/cli) to deploy the program.
 
 - use the already deployed `serum-dex` programs, `9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin` on **mainnet-beta** and `DESVgJVGajEgKGXhb6XmqDHGz3VjdgP7rEVESBgxmroY` on **devnet**.
 
 ## Get Started
 
 ```
-yarn add @project-serum/serum-dev-tools
+yarn add @trezoa-serum/serum-dev-tools
 ```
 
 ### Initialize a `Dex`
@@ -84,7 +84,7 @@ dex.runMarketMaker(market, owner, {
   durationInSecs: 30,
   orderCount: 3,
   initialBidSize: 1000,
-  baseGeckoSymbol: "solana",
+  baseGeckoSymbol: "trezoa",
   quoteGeckoSymbol: "usd",
 });
 ```

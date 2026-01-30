@@ -1,9 +1,9 @@
-import { Keypair } from "@solana/web3.js";
+import { Keypair } from "@trezoa/web3.js";
 import fs from "fs";
 import path from "path";
 
 /**
- * A wrapper class around @solana/web3.js `Keypair` that allows persisting key-pairs in your local filesystem.
+ * A wrapper class around @trezoa/web3.js `Keypair` that allows persisting key-pairs in your local filesystem.
  */
 export class FileKeypair {
   public absoluteFilePath: string;

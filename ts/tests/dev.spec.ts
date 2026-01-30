@@ -1,4 +1,4 @@
-import { Connection, LAMPORTS_PER_SOL, PublicKey } from "@solana/web3.js";
+import { Connection, LAMPORTS_PER_SOL, PublicKey } from "@trezoa/web3.js";
 import { assert } from "chai";
 import { Coin, Dex, DexMarket, FileKeypair } from "../src";
 

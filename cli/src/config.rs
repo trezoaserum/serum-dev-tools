@@ -77,4 +77,4 @@ pub fn with_config<R>(cfg_override: &ConfigOverride, f: impl FnOnce(&Config) -> 
     r
 }
 
-crate::home_path!(WalletPath, ".config/solana/id.json");
+crate::home_path!(WalletPath, ".config/trezoa/id.json");

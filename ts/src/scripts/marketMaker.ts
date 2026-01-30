@@ -4,8 +4,8 @@ import {
   PublicKey,
   Signer,
   Transaction,
-} from "@solana/web3.js";
-import { Market as SerumMarket } from "@project-serum/serum";
+} from "@trezoa/web3.js";
+import { Market as SerumMarket } from "@trezoa-serum/serum";
 import { FileKeypair } from "../fileKeypair";
 import { DexMarket } from "../market";
 import axios from "axios";

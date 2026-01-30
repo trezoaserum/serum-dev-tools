@@ -1,11 +1,11 @@
-import { accountFlagsLayout } from "@project-serum/serum/lib/layout";
+import { accountFlagsLayout } from "@trezoa-serum/serum/lib/layout";
 import {
   AccountInfo,
   Connection,
   LAMPORTS_PER_SOL,
   ParsedAccountData,
   PublicKey,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { Dex, DexMarket, FileKeypair } from "../src";
 
 const main = async () => {

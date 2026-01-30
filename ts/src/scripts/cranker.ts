@@ -1,6 +1,6 @@
 import { MessageType } from "../types";
-import { Market as SerumMarket } from "@project-serum/serum";
-import { Connection, Keypair, PublicKey, Transaction } from "@solana/web3.js";
+import { Market as SerumMarket } from "@trezoa-serum/serum";
+import { Connection, Keypair, PublicKey, Transaction } from "@trezoa/web3.js";
 import { delay, logIfVerbose } from "../utils";
 import { FileKeypair } from "../fileKeypair";
 
